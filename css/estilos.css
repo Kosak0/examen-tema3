@@ -1,0 +1,42 @@
+body {
+    font-family: monospace;
+    background-color: rgb(26, 33, 39);
+    color: white;
+}
+
+.horario {
+    border-collapse: collapse;
+    border-color: cyan;
+    width: 400px;
+    height: 90px;
+    text-align: center;
+}
+
+thead {
+    background-color: cyan;
+    color: black;
+    font-size: large;
+}
+
+.footer {
+    font-style: italic;
+    text-align: center;
+}
+
+.desc-ariobot {
+    font-style: italic;
+}
+
+a {
+    text-emphasis: none;
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: aqua;
+}

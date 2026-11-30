@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club de Robótica Aria</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Introducción al club -->
+    <h1>Club de Robótica Aria</h1>
+    <p>Bienvenido al club de robótica más avanzado de Europa. En Centro Aria contamos con los mejores recursos
+        tecnológicos, <br>como los
+        nuevos procesadores Spark de Nvidia, con una capacidad sin precedente en procesamiento de IA.</p>
+
+    <!-- Mostramos a nuestro robot insertando un figure con figcaption -->
+    <figure>
+        <img src="img/robot.jpg" alt="Nuestro robot, Ario-bot, saludando en nuestro taller" width="400" height="200">
+        <figcaption class="desc-ariobot">Ario-bot, nuestro robot autónomo.</figcaption>
+    </figure>
+
+    <!-- Aquí creamos una lista no ordenada para indicar lo que hay que traer a las sesiones -->
+    <h2>¿Qué necesitas traer?</h2>
+    <ul>
+        <li>Tu ordenador portátil</li>
+        <li>Tu acreditación de acceso</li>
+        <li><strong>Ganas de aprender</strong></li>
+    </ul>
+
+    <!-- Usamos una lista ordenada para mostrar los pasos a seguir para inscribirse -->
+    <h2>Cómo inscribirte</h2>
+    <ol type="1">
+        <li>Entra en el apartado "Inscripciones" y descarga el formulario</li>
+        <li>Rellénalo con tus datos y recuerda firmarlo (admitimos firma digital</li>
+        <li>Envíanos tu formulario de inscripción en PDF y una copia de tu DNI (por ambas caras) <br>pulsando en el botón
+            "Iniciar inscripción" del apartado anteriormente mencionado.</li>
+        <li><a href="#horario">Recuerda consultar aquí el horario de las clases.</a></li>
+    </ol>
+
+    <!-- Creamos el horario de las sesiones usando una tabla -->
+    <h2>Horario de las sesiones</h2>
+    <table id="horario" class="horario" border="1">
+        <thead>
+            <tr>
+                <th>Día</th>
+                <th>Hora</th>
+                <th>Actividad</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>03/11/2026</td>
+                <td>9:00</td>
+                <td>Introducción a la Robótica</td>
+            </tr>
+            <tr>
+                <td>04/11/2026</td>
+                <td>9:00</td>
+                <td>Programando con Arduino</td>
+            </tr>
+            <tr>
+                <td>05/11/2026</td>
+                <td>9:00</td>
+                <td>TinyML aplicado a Robótica</td>
+            </tr>
+        </tbody>
+    </table>
+    <br>
+    <br>
+    <!-- Metemos el footer con el nombre del club y del centro -->
+    <footer class="footer"><strong>© Club de Robótica Aria · Centro Aria, Córdoba</strong></footer>
+</body>
+
+</html>
